@@ -23,6 +23,16 @@
     <td>Open the enderchest</td>
   </tr>
   <tr>
+    <td></td>
+    <td>mzp.enderchest.group.GROUP</td>
+    <td>Assign player a group from the config</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>mzp.enderchest.addition.AMOUNT</td>
+    <td>Add x unlocked amount to the player</td>
+  </tr>
+  <tr>
     <td>/enderchest unlock add &#60;player&#62; &#60;amount&#62;</td>
     <td>mzp.enderchest.command.enderchest.unlock.add</td>
     <td>Add x unlock amount to the player</td>
