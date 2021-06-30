@@ -23,6 +23,11 @@
     <td>Open the enderchest</td>
   </tr>
   <tr>
+    <td>/enderchest open &#60;player&#62;</td>
+    <td>mzp.enderchest.command.enderchest.open.other</td>
+    <td>Open the enderchest from a player</td>
+  </tr>
+  <tr>
     <td></td>
     <td>mzp.enderchest.group.GROUP</td>
     <td>Assign player a group from the config</td>
