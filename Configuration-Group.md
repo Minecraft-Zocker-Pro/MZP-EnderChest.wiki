@@ -18,7 +18,7 @@ Example output
 
 <p>
 The name "vip" can be changed how you want it. <br>
-"Unlocked" means, how many slots the plaayer unlock. <br>
+"Unlocked" means, how many slots the player unlock. <br>
 </p>
 
 <b>How can I assign the group?<b>
